@@ -1,7 +1,11 @@
 <!-- GitHub profile README for sudeep5453 -->
 <div align="center">
-  <img width="100%" src="./assets/profile-overview.svg" alt="Sudeep Kanikicharla: AI and Data Science undergraduate, technical skills and flagship projects" />
-  <br />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:174A8B,100:06B6D4&height=230&section=header&text=Sudeep%20Kanikicharla&fontSize=43&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Data%20Science%20%7C%20Software%20Development&descAlignY=59&descSize=15" alt="Sudeep Kanikicharla — AI, Data Science and Software Development" />
+
+  <a href="https://github.com/sudeep5453"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=22B8CF&center=true&vCenter=true&width=780&lines=AI+%26+Data+Science+Undergraduate;Machine+Learning+%26+Computer+Vision;Full-Stack+AI+Application+Developer;Building+AI+for+Real-World+Problems" alt="AI and Data Science undergraduate, machine learning, computer vision and full-stack development" /></a>
+
+  **B.Tech — Artificial Intelligence & Data Science | VVIT, Guntur | Class of 2027**
+
   <a href="https://github.com/sudeep5453"><img src="https://img.shields.io/badge/GitHub-sudeep5453-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:knvsudeep@gmail.com"><img src="https://img.shields.io/badge/Email-Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/sudeep5453?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Projects-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
