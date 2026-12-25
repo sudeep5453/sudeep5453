@@ -211,7 +211,7 @@ A recruitment platform that uses NLP and semantic skill matching to analyze resu
 ### 📈 Contribution Activity
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=sudeep5453&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+  <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sudeep5453&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </div>
 
 ## 🐍 Contribution Snake
